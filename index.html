@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+<meta charset="UTF-8">
+<title>MovieFlix</title>
+<link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+
+<h1 class="logo">MovieFlix</h1>
+
+<input type="text" id="searchInput" placeholder="Search movies...">
+
+<button onclick="searchMovies()">Search</button>
+
+</header>
+
+<section>
+<div class="filters">
+
+<button onclick="filterMovies('All')">All</button>
+<button onclick="filterMovies('Action')">Action</button>
+<button onclick="filterMovies('Drama')">Drama</button>
+<button onclick="filterMovies('Comedy')">Comedy</button>
+<button onclick="filterMovies('Sci-Fi')">Sci-Fi</button>
+
+</div>
+
+<h2>Popular Movies</h2>
+
+<div id="movieContainer" class="movie-container"></div>
+
+<div class="pagination">
+
+<a href="page2.html">
+<button class="next-btn">Next Page ➜</button>
+</a>
+
+</div>
+
+</section>
+
+<div id="movieModal" class="modal">
+
+<div class="modal-content">
+
+<span class="close">&times;</span>
+
+<img id="modalPoster">
+
+<h2 id="modalTitle"></h2>
+
+<p id="modalGenre"></p>
+
+<p id="modalYear"></p>
+
+<p id="modalPlot"></p>
+
+</div>
+
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
